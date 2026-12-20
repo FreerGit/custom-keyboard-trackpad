@@ -2914,7 +2914,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 80.01 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3016,7 +3016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 156.21 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3198,7 +3198,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 237.49 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3300,7 +3300,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 116.84 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -3482,7 +3482,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 196.85 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3664,7 +3664,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 116.84 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3926,7 +3926,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 116.84 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4188,7 +4188,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 80.01 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4290,7 +4290,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 116.84 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4472,7 +4472,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 196.85 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4734,7 +4734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 237.49 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4837,7 +4837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_3.5mm_PJ320E_Horizontal"
+		(property "Footprint" "Connector_Audio:Jack_3.5mm_PJ320D_Horizontal"
 			(at 134.62 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5083,7 +5083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 80.01 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5445,7 +5445,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 237.49 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5707,7 +5707,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 156.21 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5809,7 +5809,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 196.85 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5911,7 +5911,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 156.21 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6170,7 +6170,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 116.84 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6272,7 +6272,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 156.21 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6374,7 +6374,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 156.21 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6956,7 +6956,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 196.85 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7058,7 +7058,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 196.85 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7320,7 +7320,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 156.21 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -7422,7 +7422,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 116.84 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7604,7 +7604,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 196.85 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -7866,7 +7866,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 80.01 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8045,7 +8045,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 80.01 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -8147,7 +8147,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 80.01 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8249,7 +8249,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 237.49 121.92 0)
 			(hide yes)
 			(show_name no)
